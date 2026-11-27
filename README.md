@@ -10,7 +10,7 @@ including through walls, when it has the penetration budget.
 Paste `killaura.luau` into any executor. It auto-starts on spawn.
 
 ```lua
-exec(game:HttpGet("https://raw.githubusercontent.com/<you>/<repo>/main/killaura.luau"))
+exec(game:HttpGet("https://raw.githubusercontent.com/heburtbuthert-max/cold-war-kill-aura/main/killaura.luau"))
 ```
 
 ## API (`_G.KA`)
@@ -48,3 +48,7 @@ Reloads, clip counts and reserve ammo are read from the weapon's real
   to find a clean line through cover.
 - All remote traffic uses the game's native payloads — nothing extra to
   fingerprint beyond normal shot volume.
+
+## Credits
+
+Built with **Qwen 27B uncensored** — no Claude involved.
